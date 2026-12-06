@@ -1,0 +1,33 @@
+GDF Native Launcher
+Copyright (c) 2026 ry.riyadi (https://www.tiktok.com/@ry.riyadi). All rights reserved.
+
+This licence covers the GDF Native Launcher: its source code, its user interface, the RY logo and icons in
+launcher/assets, and its documentation (together, "the Software").
+
+You may, free of charge:
+  1. download the Software and use it on your own computers to play a copy of Global Defence Force that you own;
+  2. read the source code and change it for your own private use;
+  3. share the link to the official repository or its release page:
+     https://github.com/riyadi-coder/Global_defenseForce_portinganPC
+
+You may not, without written permission from ry.riyadi:
+  1. publish, upload or distribute the Software or a modified version of it anywhere else (mirrors, reuploads,
+     other repositories, file hosts, bundles);
+  2. remove or change the copyright notices, the author's name or the RY logo, or present the Software (or a
+     modified version) as your own work;
+  3. sell the Software, include it in a paid product, or put it behind a paywall or a link shortener.
+
+The Software contains no game code, game data, disc images, BIOS files or copyrighted artwork from the game.
+Players must use their own copy of the game. Files that the Software makes from a player's game (the translated
+program, the disc image, memory cards) belong to that player's copy and must not be shared.
+
+Third-party software that the Software downloads or works with keeps its own licence (see NOTICE.md).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Global Defence Force is a trademark of its respective owners (SANDLOT, D3 PUBLISHER, D3Publisher of Europe).
+This is an unofficial fan project and is not affiliated with or endorsed by them or by Sony Interactive
+Entertainment. "PlayStation" and "PS2" are trademarks of Sony Interactive Entertainment Inc.

@@ -1,0 +1,21 @@
+GDF Native Launcher - Global Defence Force (PS2 PAL) jadi game PC native, tanpa BIOS
+(c) 2026 ry.riyadi - https://www.tiktok.com/@ry.riyadi
+Repo resmi: https://github.com/riyadi-coder/Global_defenseForce_portinganPC
+
+CARA PAKAI
+1. Ekstrak ZIP ini ke folder dengan path pendek, misalnya D:\GDF\
+   (jangan di Program Files, jangan di folder yang path-nya panjang).
+2. Buka "GDF Native Launcher\GDF Native Launcher.exe".
+   Kalau Windows bilang "Windows protected your PC": klik More info -> Run anyway.
+3. Di halaman Main, pilih ISO Global Defence Force PAL Eropa (serial SLES-54464),
+   lalu klik SIAPKAN GAME. Pertama kali butuh internet dan 15-40 menit.
+4. Klik MAIN.
+
+DI DALAM GAME
+F1 menu cepat & daftar tombol | F2 gaya gambar | F5 / F8 quick save / load | F11 layar penuh
+Simpan progres lewat EDF Headquarters -> Save (game tidak punya autosave).
+
+CATATAN
+- Launcher ini TIDAK berisi file game, ISO, atau BIOS. Pakai game milik sendiri.
+- Versi Jepang (SLPM-62652) belum bisa.
+- Lisensi: LICENSE.txt. Kredit pihak ketiga: NOTICE.md.
